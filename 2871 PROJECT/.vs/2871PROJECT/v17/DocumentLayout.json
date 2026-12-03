@@ -1,0 +1,152 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\BC Stuff\\2nd Year\\prg\\2871 PROJECT\\2871 PROJECT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F6A6CF6B-19C0-408B-B4D0-124593D25041}|2871PROJECT.csproj|C:\\Users\\User\\Desktop\\BC Stuff\\2nd Year\\prg\\2871 PROJECT\\2871 PROJECT\\autosavethread.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6A6CF6B-19C0-408B-B4D0-124593D25041}|2871PROJECT.csproj|solutionrelative:autosavethread.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6A6CF6B-19C0-408B-B4D0-124593D25041}|2871PROJECT.csproj|c:\\users\\user\\desktop\\bc stuff\\2nd year\\prg\\2871 project\\2871 project\\interfaces.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6A6CF6B-19C0-408B-B4D0-124593D25041}|2871PROJECT.csproj|solutionrelative:interfaces.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6A6CF6B-19C0-408B-B4D0-124593D25041}|2871PROJECT.csproj|C:\\Users\\User\\Desktop\\BC Stuff\\2nd Year\\prg\\2871 PROJECT\\2871 PROJECT\\exceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6A6CF6B-19C0-408B-B4D0-124593D25041}|2871PROJECT.csproj|solutionrelative:exceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6A6CF6B-19C0-408B-B4D0-124593D25041}|2871PROJECT.csproj|C:\\Users\\User\\Desktop\\BC Stuff\\2nd Year\\prg\\2871 PROJECT\\2871 PROJECT\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6A6CF6B-19C0-408B-B4D0-124593D25041}|2871PROJECT.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6A6CF6B-19C0-408B-B4D0-124593D25041}|2871PROJECT.csproj|C:\\Users\\User\\Desktop\\BC Stuff\\2nd Year\\prg\\2871 PROJECT\\2871 PROJECT\\inventorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6A6CF6B-19C0-408B-B4D0-124593D25041}|2871PROJECT.csproj|solutionrelative:inventorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6A6CF6B-19C0-408B-B4D0-124593D25041}|2871PROJECT.csproj|C:\\Users\\User\\Desktop\\BC Stuff\\2nd Year\\prg\\2871 PROJECT\\2871 PROJECT\\events.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6A6CF6B-19C0-408B-B4D0-124593D25041}|2871PROJECT.csproj|solutionrelative:events.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6A6CF6B-19C0-408B-B4D0-124593D25041}|2871PROJECT.csproj|C:\\Users\\User\\Desktop\\BC Stuff\\2nd Year\\prg\\2871 PROJECT\\2871 PROJECT\\autosavethread.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6A6CF6B-19C0-408B-B4D0-124593D25041}|2871PROJECT.csproj|solutionrelative:autosavethread.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6A6CF6B-19C0-408B-B4D0-124593D25041}|2871PROJECT.csproj|C:\\Users\\User\\Desktop\\BC Stuff\\2nd Year\\prg\\2871 PROJECT\\2871 PROJECT\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6A6CF6B-19C0-408B-B4D0-124593D25041}|2871PROJECT.csproj|solutionrelative:item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AutoSaveThread.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\BC Stuff\\2nd Year\\prg\\2871 PROJECT\\2871 PROJECT\\AutoSaveThread.Designer.cs",
+              "RelativeDocumentMoniker": "AutoSaveThread.Designer.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\BC Stuff\\2nd Year\\prg\\2871 PROJECT\\2871 PROJECT\\AutoSaveThread.Designer.cs",
+              "RelativeToolTip": "AutoSaveThread.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:45:02.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AutoSaveThread.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\BC Stuff\\2nd Year\\prg\\2871 PROJECT\\2871 PROJECT\\AutoSaveThread.cs",
+              "RelativeDocumentMoniker": "AutoSaveThread.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\BC Stuff\\2nd Year\\prg\\2871 PROJECT\\2871 PROJECT\\AutoSaveThread.cs",
+              "RelativeToolTip": "AutoSaveThread.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:45:02.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\BC Stuff\\2nd Year\\prg\\2871 PROJECT\\2871 PROJECT\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\BC Stuff\\2nd Year\\prg\\2871 PROJECT\\2871 PROJECT\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:45:02.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Item.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\BC Stuff\\2nd Year\\prg\\2871 PROJECT\\2871 PROJECT\\Item.cs",
+              "RelativeDocumentMoniker": "Item.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\BC Stuff\\2nd Year\\prg\\2871 PROJECT\\2871 PROJECT\\Item.cs",
+              "RelativeToolTip": "Item.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:45:02.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InventoryManager.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\BC Stuff\\2nd Year\\prg\\2871 PROJECT\\2871 PROJECT\\InventoryManager.cs",
+              "RelativeDocumentMoniker": "InventoryManager.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\BC Stuff\\2nd Year\\prg\\2871 PROJECT\\2871 PROJECT\\InventoryManager.cs",
+              "RelativeToolTip": "InventoryManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAACmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:45:02.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "interfaces.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\BC Stuff\\2nd Year\\prg\\2871 PROJECT\\2871 PROJECT\\interfaces.cs",
+              "RelativeDocumentMoniker": "interfaces.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\BC Stuff\\2nd Year\\prg\\2871 PROJECT\\2871 PROJECT\\interfaces.cs",
+              "RelativeToolTip": "interfaces.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:45:02.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Exceptions.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\BC Stuff\\2nd Year\\prg\\2871 PROJECT\\2871 PROJECT\\Exceptions.cs",
+              "RelativeDocumentMoniker": "Exceptions.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\BC Stuff\\2nd Year\\prg\\2871 PROJECT\\2871 PROJECT\\Exceptions.cs",
+              "RelativeToolTip": "Exceptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:45:02.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Events.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\BC Stuff\\2nd Year\\prg\\2871 PROJECT\\2871 PROJECT\\Events.cs",
+              "RelativeDocumentMoniker": "Events.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\BC Stuff\\2nd Year\\prg\\2871 PROJECT\\2871 PROJECT\\Events.cs",
+              "RelativeToolTip": "Events.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:45:02.467Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
